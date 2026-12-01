@@ -94,10 +94,11 @@ A curated set of open-source tools (mostly in [suanPan](https://github.com/TLCFE
 | 1 | [**suanPan**](https://github.com/TLCFEM/suanPan) 🧮 | **An Open Source, Parallel and Heterogeneous Finite Element Analysis Framework.** *Please feel free to request features if you are interested in implementing your research work in suanPan!* |
 | 2 | [**motion-base**](https://github.com/TLCFEM/motion-base) 🌏 | A ground motion database |
 | 3 | [**ezp**](https://github.com/TLCFEM/ezp) 🪢 | Lightweight C++ wrapper for selected distributed solvers |
-| 4 | [**msglc**](https://github.com/TLCFEM/msglc) 🗜️ | (De)serialize JSON objects with lazy/partial loading containers using msgpack |
-| 5 | [**VPMR**](https://github.com/TLCFEM/vpmr) 🥷 | C++/Python implementation of the VPMR algorithm |
-| 6 | [**Damping Dolphin**](https://github.com/TLCFEM/damping-dolphin) 🐬 | Utility to visualise and generate parameter sets for the damping model |
-| 7 | [**alcongrator**](https://github.com/TLCFEM/alcongrator) 〰 | Utility to generate ground motion history based on given records |
+| 4 | [**GSPIKE**](https://github.com/TLCFEM/GSPIKE) ⚡ | Mixed-precision GPU direct solver for banded linear systems |
+| 5 | [**msglc**](https://github.com/TLCFEM/msglc) 🗜️ | (De)serialize JSON objects with lazy/partial loading containers using msgpack |
+| 6 | [**VPMR**](https://github.com/TLCFEM/vpmr) 🥷 | C++/Python implementation of the VPMR algorithm |
+| 7 | [**Damping Dolphin**](https://github.com/TLCFEM/damping-dolphin) 🐬 | Utility to visualise and generate parameter sets for the damping model |
+| 8 | [**alcongrator**](https://github.com/TLCFEM/alcongrator) 〰 | Utility to generate ground motion history based on given records |
 
 ---
 
