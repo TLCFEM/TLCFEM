@@ -1,6 +1,6 @@
 # 👤 `^(?:Dr\.\s)?Theodor(?:e)?\s[^ABD-Z]hang$`
 
-[![Uncensored Internet For IR, CN, RU](https://img.shields.io/badge/🌐_-Uncensored%20Internet-blueviolet)](https://tlcfem.top/gem)
+[![Uncensored Internet For IR, CN, RU](https://img.shields.io/badge/🌐_Uncensored_Internet-Get_Access_→-blueviolet?style=for-the-badge)](https://tlcfem.top/gem)
 
 > *A computational mechanics researcher, finite element enthusiast, and maintainer of open scientific software.*
 
@@ -81,7 +81,7 @@ I am passionate about the following topics in **computational mechanics**:
 
 ## 📜 Curriculum Vitae
 
-Prefer the classic formats? Feel free to grab my **[CV (PDF)](CV.pdf)** or explore my **[ORCID](https://orcid.org/0000-0002-4911-0230)** profile.
+Prefer the classic formats? Feel free to grab my **[CV (PDF)](CV.pdf)** or explore my [![ORCID](https://img.shields.io/badge/0000--0002--4911--0230-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-4911-0230) profile.
 
 ---
 
